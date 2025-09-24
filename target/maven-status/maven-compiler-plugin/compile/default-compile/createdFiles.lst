@@ -1,0 +1,4 @@
+com\example\db\DBConnection.class
+com\example\login\LoginServlet.class
+com\example\login\RegisterServlet.class
+com\example\HomeServlet.class
