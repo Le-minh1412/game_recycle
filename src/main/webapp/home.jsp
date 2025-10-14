@@ -1,22 +1,26 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ page import="com.example.model.User" %>
 <%@ page import="java.sql.*" %>
 <%@ page import="jakarta.servlet.http.HttpSession" %>
 <%@ page import="com.example.db.DBConnection" %>
 
 <%
-    // Lấy account_id từ session
     HttpSession sess = request.getSession(false);
-    if (sess == null || sess.getAttribute("account_id") == null) {
+    User user = null;
+    if (sess != null) {
+        user = (User) sess.getAttribute("user");
+    }
+
+    if (user == null) {
         response.sendRedirect("login.jsp");
         return;
     }
 
-    int accountId = (Integer) sess.getAttribute("account_id");
+    int accountId = user.getAccountId();
 
     String fullname = "";
     int wins = 0, totalMatches = 0, bestScore = 0;
 
-    // Thông tin người chơi hiện tại
     try (Connection conn = DBConnection.getConnection()) {
         String sql = "SELECT fullname, wins, total_matches, best_score " +
                      "FROM user_profiles WHERE user_id=?";
@@ -33,6 +37,7 @@
         e.printStackTrace();
     }
 %>
+
 
 <!doctype html>
 <html>
@@ -156,7 +161,9 @@
   <div class="main">
     <!-- Nút đấu luyện -->
     <div class="practice">
-      <button>Đấu luyện</button>
+        <a href="battle_arena.jsp">
+            <button type="button">Đấu luyện</button>
+        </a>
     </div>
 
     <!-- Danh sách online -->

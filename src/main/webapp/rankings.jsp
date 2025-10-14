@@ -20,7 +20,7 @@
   .container {
     width: calc(100% - 300px);
     height: 100%;
-    background: url("anh12.jpg") no-repeat center center;
+    background: url("img/anh12.jpg") no-repeat center center;
     background-size: cover;
     position: relative;
   }

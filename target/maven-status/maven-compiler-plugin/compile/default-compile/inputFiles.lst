@@ -1,4 +1,5 @@
 C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\db\DBConnection.java
-C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\HomeServlet.java
-C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\login\LoginServlet.java
-C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\login\RegisterServlet.java
+C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\model\User.java
+C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\controller\RegisterServlet.java
+C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\dao\UserDAO.java
+C:\Users\AD\Desktop\game-recycle\src\main\java\com\example\controller\LoginServlet.java

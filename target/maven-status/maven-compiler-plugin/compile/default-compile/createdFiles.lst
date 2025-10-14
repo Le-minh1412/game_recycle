@@ -1,4 +1,5 @@
 com\example\db\DBConnection.class
-com\example\login\LoginServlet.class
-com\example\login\RegisterServlet.class
-com\example\HomeServlet.class
+com\example\controller\LoginServlet.class
+com\example\dao\UserDAO.class
+com\example\model\User.class
+com\example\controller\RegisterServlet.class
